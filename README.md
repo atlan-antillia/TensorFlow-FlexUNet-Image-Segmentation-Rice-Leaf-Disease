@@ -22,6 +22,7 @@ was derived by us from the following Kaggle datasets:
 As shown below, the inferred masks predicted by our segmentation are somewhat similar to the ground truth masks,
  but differ in the details.<br>
 <br>
+<b>class_color_map={Bacterialblight: yellow,  Blast: green, Brownspot: red, Tungro: magenta}</b><br><br>
 <table>
 <tr>
 <th>Input: image</th>
@@ -290,7 +291,7 @@ Specified rgb color map dict for Rice-Leaf-Disease 2 classes.<br>
 mask_datatype= "categorized"
 mask_file_format = ".png"
 ;Rice-Leaf-Disease rgb color map dict for 1+4 classes.
-;                   Bacterialblight: yellow,  Blast: green, Brownspot: red, Tungo: magenta   
+;                   Bacterialblight: yellow,  Blast: green, Brownspot: red, Tungro: magenta   
 rgb_map = {(0,0,0):0,(210, 210,20):1,(20, 210,20):2,(210, 20,20):3, (210, 20,210):4}
 
 </pre>
@@ -379,6 +380,7 @@ python ../../../src/TensorFlowFlexUNetInferencer.py ./train_eval_infer_aug.confi
 <b>Enlarged images and masks for Rice Leaf Disease Images</b><br>
 As shown below, the inferred masks predicted by our segmentation are somewhat similar to the ground truth masks,
  but differ in the details.<br><br>
+ <b>class_color_map={Bacterialblight: yellow, Blast: green, Brownspot: red, Tungro: magenta}</b><br><br>
 <table>
 <tr>
 <th>Image</th>
